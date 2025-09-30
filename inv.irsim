@@ -1,0 +1,13 @@
+ana in out
+h Vdd!
+l GND!
+l in
+s
+assert out h
+s
+assert out h
+h in
+s
+assert out l
+s
+assert out l

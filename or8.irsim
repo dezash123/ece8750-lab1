@@ -1,0 +1,16 @@
+ana a b c d e f g h out
+
+h Vdd!
+l GND!
+
+vector IN a b c d e f g h
+
+setvector IN 0x00
+s
+assert out l
+
+for {set i 1} {$i < 256} {incr i} { setvector IN 0x[format %02x $i]; s; assert out h }
+
+setvector IN 0xFF
+s
+assert out h

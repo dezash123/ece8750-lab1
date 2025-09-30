@@ -1,0 +1,52 @@
+magic
+tech scmos
+timestamp 1758165645
+<< polycontact >>
+rect 4 28 9 33
+rect 4 14 9 19
+rect 37 -19 42 -14
+rect 37 -33 42 -28
+rect 4 -65 9 -60
+rect 4 -79 9 -74
+<< metal1 >>
+rect 3 -57 8 11
+rect 21 -14 25 21
+rect 38 3 43 7
+rect 34 -2 43 3
+rect 38 -6 43 -2
+rect 21 -18 37 -14
+rect 37 -44 42 -33
+rect 21 -48 42 -44
+rect 21 -67 25 -48
+<< m2contact >>
+rect 29 -2 34 3
+rect 21 -26 26 -21
+rect 38 -72 43 -67
+<< metal2 >>
+rect 12 -2 29 3
+rect 12 -52 17 -2
+rect 26 -26 46 -21
+rect 12 -57 43 -52
+rect 38 -67 43 -57
+use nand2  nand2_0
+timestamp 1758165645
+transform 0 -1 -5 1 0 -45
+box -1 -51 45 -5
+use nor2  nor2_0
+timestamp 1758165645
+transform 0 -1 -5 1 0 1
+box -1 -51 45 -5
+use nor2  nor2_1
+timestamp 1758165645
+transform 0 -1 -5 -1 0 -47
+box -1 -51 45 -5
+<< labels >>
+rlabel polycontact 4 28 9 33 1 a
+rlabel polycontact 4 14 9 19 1 b
+rlabel polycontact 4 -65 9 -60 1 c
+rlabel polycontact 4 -79 9 -74 1 d
+rlabel space 23 -92 46 46 1 GND!
+rlabel metal2 38 -67 43 -52 1 GND!
+rlabel metal1 3 -57 8 11 3 Vdd!
+rlabel metal2 26 -26 46 -21 1 out
+<< end >>

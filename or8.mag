@@ -1,0 +1,77 @@
+magic
+tech scmos
+timestamp 1758166103
+<< polycontact >>
+rect 5 258 10 263
+rect 5 244 10 249
+rect 69 171 74 176
+rect 5 165 10 170
+rect 5 151 10 156
+rect 52 140 57 145
+rect 69 125 74 130
+rect 5 120 10 125
+rect 5 106 10 111
+rect 5 27 10 32
+rect 5 13 10 18
+<< metal1 >>
+rect 59 180 83 185
+rect 13 127 18 132
+rect 39 86 44 151
+rect 69 152 73 171
+rect 48 145 53 149
+rect 48 140 52 145
+rect 69 108 74 125
+rect 86 123 91 169
+rect 77 118 91 123
+rect 77 86 82 118
+rect 39 81 82 86
+<< m2contact >>
+rect 4 182 9 187
+rect 59 159 64 164
+rect 4 90 9 95
+rect 48 149 53 154
+rect 51 113 56 118
+rect 69 103 74 108
+<< metal2 >>
+rect 29 204 53 209
+rect 4 145 9 182
+rect 48 154 53 204
+rect 4 140 24 145
+rect 19 105 24 140
+rect 59 118 64 159
+rect 56 113 64 118
+rect 51 105 56 113
+rect 4 100 56 105
+rect 4 95 9 100
+rect 69 71 74 103
+rect 31 66 74 71
+use inv  inv_0
+timestamp 1758165645
+transform 0 -1 43 1 0 159
+box -1 -52 32 -4
+use nor2  nor2_0
+timestamp 1758165645
+transform 0 -1 43 1 0 113
+box -1 -51 45 -5
+use or4  or4_0
+timestamp 1758165645
+transform 1 0 1 0 1 92
+box 0 -92 46 46
+use or4  or4_1
+timestamp 1758165645
+transform 1 0 1 0 1 230
+box 0 -92 46 46
+<< labels >>
+rlabel metal1 59 180 83 185 1 out
+rlabel polycontact 5 258 10 263 1 a
+rlabel polycontact 5 244 10 249 1 b
+rlabel polycontact 5 165 10 170 1 c
+rlabel polycontact 5 151 10 156 1 d
+rlabel polycontact 5 120 10 125 1 e
+rlabel polycontact 5 106 10 111 1 f
+rlabel polycontact 5 27 10 32 1 g
+rlabel polycontact 5 13 10 18 1 h
+rlabel metal2 19 118 24 123 1 Vdd!
+rlabel metal2 19 100 24 145 1 Vdd!
+rlabel metal1 39 81 44 151 1 GND!
+<< end >>

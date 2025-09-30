@@ -1,0 +1,99 @@
+ana a b c d out
+h Vdd!
+l GND!
+l a
+l b
+l c
+l d
+s
+assert out l
+l a
+l b
+l c
+h d
+s
+assert out h
+l a
+l b
+h c
+l d
+s
+assert out h
+l a
+l b
+h c
+h d
+s
+assert out h
+l a
+h b
+l c
+l d
+s
+assert out h
+l a
+h b
+l c
+h d
+s
+assert out h
+l a
+h b
+h c
+l d
+s
+assert out h
+l a
+h b
+h c
+h d
+s
+assert out h
+h a
+l b
+l c
+l d
+s
+assert out h
+h a
+l b
+l c
+h d
+s
+assert out h
+h a
+l b
+h c
+l d
+s
+assert out h
+h a
+l b
+h c
+h d
+s
+assert out h
+h a
+h b
+l c
+l d
+s
+assert out h
+h a
+h b
+l c
+h d
+s
+assert out h
+h a
+h b
+h c
+l d
+s
+assert out h
+h a
+h b
+h c
+h d
+s
+assert out h
